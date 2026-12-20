@@ -1,5 +1,7 @@
 # 🏨 ctrip-hotel-price · 携程酒店查价
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 > AI Skill：通过 Playwright MCP 操控真实浏览器，在携程搜索任意地点周边酒店并提取双床房价格。
 >
 > 🔍 支持搜索**城市、景区、地标**等任意目的地 · ⭐ 舒适及以上档次（3~5钻全选） · 🛏️ 双床房精准筛选 · 📍 位置子区域百分比筛选 · 👻 无感模式
@@ -63,4 +65,6 @@ powershell -Command "Start-Process 'C:\Program Files (x86)\Microsoft\Edge\Applic
 
 ## 许可 / License
 
-MIT
+本项目采用 **MIT + NO CLAUDE License (MITNC-1.0)**（SPDX: `LicenseRef-MITNC-1.0`），一种排除 Anthropic, PBC 的 MIT 风格宽松 source-available 许可。完整条款见 [LICENSE](./LICENSE)。
+
+Licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** (SPDX: `LicenseRef-MITNC-1.0`), an MIT-style permissive source-available license excluding Anthropic, PBC. See [LICENSE](./LICENSE) for full terms.
